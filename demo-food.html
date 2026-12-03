@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رستوران سبز | نمونه‌کار نورالهدی</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, sans-serif;
+    background: #080d0b;
+    color: #fff;
+    line-height: 1.8;
+}
+
+header {
+    padding: 45px 20px;
+    text-align: center;
+    background: linear-gradient(145deg, #123b29, #080d0b);
+    border-bottom: 1px solid #17633e;
+}
+
+header h1 {
+    color: #00e88a;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.section-title {
+    text-align: center;
+    margin: 35px 0 22px;
+}
+
+.section-title h2 {
+    color: #00e88a;
+    font-size: 22px;
+}
+
+.menu {
+    max-width: 750px;
+    margin: auto;
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+    gap: 15px;
+}
+
+.food-card {
+    padding: 16px;
+    background: rgba(255,255,255,.04);
+    border: 1px solid #174b35;
+    border-radius: 17px;
+    text-align: center;
+}
+
+.food-icon {
+    font-size: 48px;
+    background: rgba(0,255,140,.07);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    padding: 10px;
+}
+
+.food-card h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.price {
+    color: #00e88a;
+    font-size: 14px;
+}
+
+.order-btn {
+    display: block;
+    margin-top: 12px;
+    padding: 9px;
+    border: 1px solid #00e88a;
+    border-radius: 10px;
+    color: #00e88a;
+    background: transparent;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.about {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 22px;
+    text-align: center;
+    background: rgba(255,255,255,.04);
+    border: 1px solid #174b35;
+    border-radius: 17px;
+}
+
+.about h2 {
+    color: #00e88a;
+    margin-bottom: 10px;
+}
+
+.about p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.back {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    color: #00e88a;
+    text-decoration: none;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    border-top: 1px solid #173b2b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>رستوران سبز</h1>
+    <p>طعم خوش زندگی در کنار ما</p>
+</header>
+
+<div class="section-title">
+    <h2>منوی رستوران</h2>
+</div>
+
+<main class="menu">
+
+    <article class="food-card">
+        <div class="food-icon">🍕</div>
+        <h3>پیتزا مخصوص</h3>
+        <div class="price">۳۵۰,۰۰۰ تومان</div>
+        <button class="order-btn" onclick="demoOrder()">سفارش غذا</button>
+    </article>
+
+    <article class="food-card">
+        <div class="food-icon">🍔</div>
+        <h3>همبرگر ویژه</h3>
+        <div class="price">۲۵۰,۰۰۰ تومان</div>
+        <button class="order-btn" onclick="demoOrder()">سفارش غذا</button>
+    </article>
+
+    <article class="food-card">
+        <div class="food-icon">🍗</div>
+        <h3>مرغ سوخاری</h3>
+        <div class="price">۳۰۰,۰۰۰ تومان</div>
+        <button class="order-btn" onclick="demoOrder()">سفارش غذا</button>
+    </article>
+
+    <article class="food-card">
+        <div class="food-icon">🍝</div>
+        <h3>پاستا مخصوص</h3>
+        <div class="price">۲۸۰,۰۰۰ تومان</div>
+        <button class="order-btn" onclick="demoOrder()">سفارش غذا</button>
+    </article>
+
+</main>
+
+<section class="about">
+    <h2>درباره رستوران ما</h2>
+    <p>
+        در رستوران سبز تلاش می‌کنیم با مواد اولیه تازه
+        و کیفیت عالی، تجربه‌ای خوشمزه برای شما بسازیم.
+    </p>
+</section>
+
+<a class="back" href="index.html">بازگشت به نورالهدی ←</a>
+
+<footer>
+    طراحی نمونه توسط مجموعه نورالهدی
+</footer>
+
+<script>
+function demoOrder() {
+    alert("این یک نمونه نمایشی است و سفارش واقعی ثبت نمی‌شود.");
+}
+</script>
+
+</body>
+</html>
