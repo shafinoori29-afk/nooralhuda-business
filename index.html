@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>نورالهدی | طراحی حرفه‌ای سایت</title>
+
+    <meta name="description" content="نورالهدی؛ طراحی سایت‌های مدرن، اختصاصی و واکنش‌گرا برای کسب‌وکارها و اشخاص.">
+
+    <meta name="theme-color" content="#07130f">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#" class="logo">نورالهدی<span>.</span></a>
+
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#services">خدمات</a>
+        <a href="#portfolio">نمونه‌کارها</a>
+        <a href="#contact">تماس</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="tag">طراحی خلاقانه، حضور حرفه‌ای</span>
+
+        <h1>
+            کسب‌وکار شما،
+            <span>در دنیای دیجیتال</span>
+        </h1>
+
+        <p>
+            ما در نورالهدی وب‌سایت‌هایی مدرن،
+            زیبا و کاربردی طراحی می‌کنیم تا
+            ایده‌های شما به واقعیت تبدیل شوند.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#portfolio" class="btn primary">
+                مشاهده نمونه‌کارها
+            </a>
+
+            <a href="#contact" class="btn secondary">
+                سفارش طراحی سایت
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-decoration">
+        <div class="circle"></div>
+        <div class="glass-card">
+            <span>NOOR ALHUDA</span>
+            <h2>Web Design</h2>
+            <p>خلاقیت در طراحی، کیفیت در اجرا</p>
+        </div>
+    </div>
+
+</section>
+
+<section class="services" id="services">
+
+    <div class="section-title">
+        <span>خدمات ما</span>
+        <h2>چه کاری برای شما انجام می‌دهیم؟</h2>
+    </div>
+
+    <div class="service-grid">
+
+        <article class="service-card">
+            <div class="service-icon">01</div>
+            <h3>طراحی سایت فروشگاهی</h3>
+            <p>ساخت وب‌سایت معرفی محصولات و کسب‌وکارهای فروشگاهی.</p>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">02</div>
+            <h3>طراحی سایت شخصی</h3>
+            <p>ساخت صفحه اختصاصی برای معرفی افراد و نمونه‌کارها.</p>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">03</div>
+            <h3>طراحی سایت اختصاصی</h3>
+            <p>طراحی صفحات متناسب با نیاز و سلیقه مشتریان.</p>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="portfolio" id="portfolio">
+
+    <div class="section-title">
+        <span>نمونه‌کارها</span>
+        <h2>طراحی‌هایی برای ایده‌های متفاوت</h2>
+    </div>
+
+    <div class="portfolio-grid">
+
+        <a href="demo-shop.html" class="portfolio-card">
+            <div class="portfolio-image shop">SHOP</div>
+            <h3>فروشگاه آنلاین</h3>
+            <p>نمونه نمایشی طراحی فروشگاهی</p>
+        </a>
+
+        <a href="demo-food.html" class="portfolio-card">
+            <div class="portfolio-image food">RESTAURANT</div>
+            <h3>سایت رستوران</h3>
+            <p>نمونه نمایشی معرفی رستوران</p>
+        </a>
+
+        <a href="demo-personal.html" class="portfolio-card">
+            <div class="portfolio-image personal">PERSONAL</div>
+            <h3>سایت شخصی</h3>
+            <p>نمونه نمایشی رزومه و معرفی شخصی</p>
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+    <span>شروع یک همکاری جدید</span>
+
+    <h2>پروژه بعدی شما از اینجا شروع می‌شود</h2>
+
+    <p>
+        مشخصات اولیه پروژه خود را برای ما ارسال کنید.
+    </p>
+
+    <form id="orderForm" class="order-form">
+
+        <input
+            type="text"
+            id="customerName"
+            placeholder="نام شما"
+            required
+        >
+
+        <input
+            type="email"
+            id="customerEmail"
+            placeholder="ایمیل شما"
+            required
+        >
+
+       <input type="hidden" id="projectType" required>
+
+<div class="custom-select">
+    <button type="button" class="select-trigger" id="selectTrigger">
+        <span id="selectedText">انتخاب نوع پروژه</span>
+        <span class="select-arrow">⌄</span>
+    </button>
+
+    <div class="select-options" id="selectOptions">
+        <button type="button" data-value="فروشگاهی">فروشگاهی</button>
+        <button type="button" data-value="شخصی">شخصی</button>
+        <button type="button" data-value="معرفی کسب‌وکار">معرفی کسب‌وکار</button>
+        <button type="button" data-value="اختصاصی">اختصاصی</button>
+    </div>
+</div>
+
+        <textarea
+            id="projectDetails"
+            placeholder="توضیحات پروژه شما..."
+            rows="5"
+            required
+        ></textarea>
+
+        <button type="submit" class="btn primary">
+            ثبت درخواست سفارش
+        </button>
+
+        <div id="formMessage" class="success-message">
+    <div class="success-icon">✓</div>
+    <h3>درخواست شما آماده است!</h3>
+    <p>در حال انتقال به واتساپ هستیم...</p>
+</div>
+
+    </form>
+
+</section>
+
+
+</main>
+
+<footer>
+    <h3>نورالهدی</h3>
+    <p>طراحی سایت با خلاقیت و دقت</p>
+    <small>© 2026 Noor Alhuda - All Rights Reserved</small>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
