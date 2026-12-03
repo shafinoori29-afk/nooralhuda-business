@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه | نمونه‌کار نورالهدی</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Tahoma, sans-serif;
+            background: #080d0b;
+            color: white;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 28px 10px;
+            border: 1px solid #174b35;
+            border-radius: 18px;
+            background: rgba(15, 35, 25, .75);
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: #00e88a;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #bbb;
+            font-size: 13px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .product {
+            background: rgba(255,255,255,.04);
+            border: 1px solid #194b35;
+            border-radius: 16px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .product-icon {
+            height: 110px;
+            display: grid;
+            place-items: center;
+            font-size: 48px;
+            background: rgba(0,255,140,.07);
+            border-radius: 12px;
+            margin-bottom: 12px;
+        }
+
+        .product h3 {
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            color: #00e88a;
+            font-size: 14px;
+            margin-bottom: 14px;
+        }
+
+        .product button {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #00e88a;
+            border-radius: 10px;
+            background: transparent;
+            color: #00e88a;
+            cursor: pointer;
+        }
+
+        .back {
+            display: block;
+            width: fit-content;
+            margin: 30px auto 10px;
+            color: #00e88a;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            color: #777;
+            font-size: 12px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>فروشگاه سبز</h1>
+        <p>یک نمونه فروشگاه اینترنتی طراحی‌شده توسط نورالهدی</p>
+    </header>
+
+    <main class="products">
+
+        <article class="product">
+            <div class="product-icon">⌚</div>
+            <h3>ساعت هوشمند</h3>
+            <div class="price">۲,۵۰۰,۰۰۰ تومان</div>
+            <button type="button" onclick="alert('این فقط یک فروشگاه نمایشی است.')">مشاهده محصول</button>
+        </article>
+
+        <article class="product">
+            <div class="product-icon">🎧</div>
+            <h3>هدفون بی‌سیم</h3>
+            <div class="price">۱,۲۰۰,۰۰۰ تومان</div>
+            <button type="button" onclick="alert('این فقط یک فروشگاه نمایشی است.')">مشاهده محصول</button>
+        </article>
+
+        <article class="product">
+            <div class="product-icon">📱</div>
+            <h3>گوشی هوشمند</h3>
+            <div class="price">۱۵,۰۰۰,۰۰۰ تومان</div>
+            <button type="button" onclick="alert('این فقط یک فروشگاه نمایشی است.')">مشاهده محصول</button>
+        </article>
+
+        <article class="product">
+            <div class="product-icon">⌨️</div>
+            <h3>کیبورد گیمینگ</h3>
+            <div class="price">۱,۸۰۰,۰۰۰ تومان</div>
+            <button type="button" onclick="alert('این فقط یک فروشگاه نمایشی است.')">مشاهده محصول</button>
+        </article>
+
+    </main>
+
+    <a class="back" href="index.html">بازگشت به نورالهدی ←</a>
+
+    <footer>
+        طراحی نمونه توسط مجموعه نورالهدی
+    </footer>
+
+</body>
+</html>
